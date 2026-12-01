@@ -86,10 +86,10 @@ st.markdown("""
     color: white; padding: 27px 30px; border-radius: 18px;
     margin-bottom: 22px; 
 }
-.hero h1 { color: white; font-size: 29px; margin: 0 0 5px 0; }
+.hero h1 { color: #fff; font-size: 29px; margin: 0 0 5px 0; }
 .hero p { color: #ddd; margin: 0; letter-spacing: 2px; font-size: 12px; }
 .section-card {
-    background: white; border: 1px solid red; border-radius: 16px;
+    background: #fff; border: 1px solid #f00; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
 }
 .small-muted { color: blue; font-size: 13px; }
