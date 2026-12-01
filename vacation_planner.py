@@ -88,10 +88,7 @@ st.markdown("""
 }
 .hero h1 { color: #fff; font-size: 29px; margin: 0 0 5px 0; }
 .hero p { color: #ddd; margin: 0; letter-spacing: 2px; font-size: 12px; }
-.section-card {
-    background: #fff; border: 1px solid #0f0; border-radius: 16px;
-    padding: 18px 20px; margin: 10px 0;
-}
+
 .small-muted { color: blue; font-size: 13px; }
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
