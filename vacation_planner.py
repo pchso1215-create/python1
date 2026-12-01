@@ -80,7 +80,7 @@ def set_done(day, index, widget_key):
 st.markdown("""
 <style>
 .stApp { background: #fdd; }
-.block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem;  background: #ddd; }
+.block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem;  }
 .hero {
     background: #666;
     color: white; padding: 27px 30px; border-radius: 18px;
@@ -88,7 +88,7 @@ st.markdown("""
 }
 .hero h1 { color: #fff; font-size: 29px; margin: 0 0 5px 0; }
 .hero p { color: #ddd; margin: 0; letter-spacing: 2px; font-size: 12px; }
-
+.stVerticalBlock { background: #ddd;}
 .small-muted { color: blue; font-size: 13px; }
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
