@@ -88,7 +88,7 @@ st.markdown("""
 }
 .hero h1 { color: #fff; font-size: 29px; margin: 0 0 5px 0; }
 .hero p { color: #ddd; margin: 0; letter-spacing: 2px; font-size: 12px; }
-.st-emotion-cache-11mifpt { background: #ddd;}
+.st-emotion-cache-11mifpt { background: #fff;}
 .small-muted { color: blue; font-size: 13px; }
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
