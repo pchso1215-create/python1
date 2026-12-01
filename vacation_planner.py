@@ -79,7 +79,7 @@ def set_done(day, index, widget_key):
 # -------------------------------------
 st.markdown("""
 <style>
-.stApp { background: #eee; }
+.stApp { background: #333; }
 .block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
     background: "#eee";
@@ -87,7 +87,7 @@ st.markdown("""
     margin-bottom: 22px; 
 }
 .hero h1 { color: white; font-size: 29px; margin: 0 0 5px 0; }
-.hero p { color: #000; margin: 0; letter-spacing: 2px; font-size: 12px; }
+.hero p { color: #ddd; margin: 0; letter-spacing: 2px; font-size: 12px; }
 .section-card {
     background: white; border: 1px solid red; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
